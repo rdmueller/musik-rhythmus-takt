@@ -1,6 +1,7 @@
 {
   "format": 1,
   "strand": "musik/rhythmus-takt",
+  "recapSkip": true,
   "pages": [
     {
       "path": "rhythmus/das-brauchst-du/",
