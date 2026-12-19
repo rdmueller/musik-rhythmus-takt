@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@lernapps/app-templates": "0.45.1",
-    "@lernapps/tooling": "0.26.4",
+    "@lernapps/tooling": "^0.26.6",
     "typescript": "6.0.3",
     "vite-plus": "1.4.0",
     "vue-tsc": "3.4.2"
